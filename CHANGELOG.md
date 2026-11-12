@@ -1,3 +1,9 @@
+## [1.3.0] - 2026-11-12
+
+- Line managers now see the block for their own team (staff they manage and their departments). Users who oversee nobody still see nothing.
+- Follows the administrator's client selector.
+- Requires AI Training Matrix 1.1.0.
+
 ## [1.2.9] - 2026-11-02
 
 Tested on Moodle 4.5, 5.0, 5.1, 5.2 and 5.3.

@@ -23,7 +23,7 @@
  */
 
 /**
- * Staff training oversight block for users who can view all training records.
+ * Staff training oversight block for users who oversee staff: everyone, or their own team.
  *
  * @package    block_trainingmatrix_teacher
  * @copyright  2026 LMS-Labs
@@ -54,7 +54,8 @@ class block_trainingmatrix_teacher extends block_base {
         if (!isloggedin() || isguestuser()) {
             return $this->content;
         }
-        if (!has_capability('local/trainingmatrix:viewall', context_system::instance())) {
+        // All-staff overseers, and line managers who currently have people reporting to them.
+        if (!\local_trainingmatrix\output\training_cards::can_oversee()) {
             return $this->content;
         }
 
