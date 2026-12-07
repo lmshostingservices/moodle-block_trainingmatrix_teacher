@@ -25,7 +25,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $string['pluginname'] = 'Staff Training Dashboard';
+$string['privacy:metadata'] = 'The Staff Training Dashboard block displays aggregated training compliance data for staff management.';
 $string['trainingmatrix_teacher'] = 'Staff Training Dashboard';
 $string['trainingmatrix_teacher:addinstance'] = 'Add a new Staff Training Dashboard block';
 $string['trainingmatrix_teacher:myaddinstance'] = 'Add a new Staff Training Dashboard block to Dashboard';
-$string['privacy:metadata'] = 'The Staff Training Dashboard block displays aggregated training compliance data for staff management.';

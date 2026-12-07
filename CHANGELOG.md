@@ -1,3 +1,7 @@
+## [1.3.1] - 2026-12-07
+
+- Code-quality release: passes Moodle's plugin checks (coding style, documentation comments, stylesheet). No changes to features or settings.
+
 ## [1.3.0] - 2026-11-12
 
 - Line managers now see the block for their own team (staff they manage and their departments). Users who oversee nobody still see nothing.

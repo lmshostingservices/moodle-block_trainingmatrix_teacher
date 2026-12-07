@@ -1,7 +1,16 @@
 # Staff Training Dashboard Block
 
+## Summary
+
 This free manager companion block provides a dashboard entry point to staff
 training and compliance information maintained by AI Training Matrix.
+
+## Description
+
+The block sits on a manager's Moodle dashboard and summarises training and
+compliance for the staff they oversee, with links to the parent plugin's
+management and reporting tools. It stores no data of its own and reads the
+parent plugin's training records.
 
 ## Features
 
